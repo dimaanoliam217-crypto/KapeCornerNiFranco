@@ -92,7 +92,7 @@
         android:layout_height="wrap_content"
         android:layout_marginStart="16dp"
         android:layout_marginBottom="21dp"
-        android:text="₱239"
+        android:text="₱229"
         android:textColor="#8A6A0E"
         android:textSize="20sp"
         app:layout_constraintBottom_toTopOf="@+id/rowSize"
