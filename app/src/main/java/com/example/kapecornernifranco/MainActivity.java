@@ -40,7 +40,7 @@ public class MainActivity extends AppCompatActivity {
         });
         btnLarge.setOnClickListener(v -> {
             selectedSize = "12 pieces";
-            selectedPrice = "₱389";
+            selectedPrice = "₱379";
             txtPrice.setText(selectedPrice);
         });
         btnCancel.setOnClickListener(v -> {
